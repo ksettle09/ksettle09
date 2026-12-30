@@ -1,16 +1,28 @@
-## Hi there 👋
+# Kalob Settle
 
-<!--
-**ksettle09/ksettle09** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Aspiring Electrical Engineer interested in computer
+architecture, applied mathematics, and software. 
 
-Here are some ideas to get you started:
+### Areas of Interest
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Electrical and Computer Engineering
+- CPU, GPU, and AI Accelerator Architecture
+- Embedded Systems and PCB Design
+- Applied Mathematics and Statistical Modeling
+- Machine Learning
+- Quantitative Research
+- Python and C++ coding
+
+### Current Projects
+
+- Quantitative trading and time-series forecasting (Complete)
+- Autonomous drone flight controller development (In Progress)
+- 
+### Technologies
+
+Python · C/C++ · Linux · Git · KiCad · NumPy
+· LightGBM · Jupyter · Raspberry Pi
+
+### Development Environment
+
+Arch Linux · KDE Plasma · VS Code · Kicad 
